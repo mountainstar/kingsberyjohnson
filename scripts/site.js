@@ -30,6 +30,8 @@
     });
   }
 
+  var cmsHome = null;
+
   function applyRouteSections() {
     var path = normalizePath(window.location.pathname);
     var isHome = path === "/" || path === "/welcome";
@@ -74,15 +76,27 @@
       el.hidden = el.getAttribute("data-profile-section") !== activeProfile;
     });
 
-    var cmsSections = document.querySelectorAll("[data-cms-content]");
-    cmsSections.forEach(function (cmsSection) {
-      var inContactSection = !!cmsSection.closest("[data-contact-section]");
-      if (inContactSection) {
-        cmsSection.hidden = !isContact;
-      } else {
-        cmsSection.hidden = isHome || isWho || isWhat || isContact || !!activePractice || !!activeProfile;
+    // The page's CMS content ({squarespace.main-content}) is printed once, in
+    // .cms-main-content, because Squarespace's editor needs a single editable
+    // region. On /contact that region holds the Form Block, so move it into
+    // the contact card; on every other route, keep it in its original spot.
+    var cmsMain = document.querySelector(".cms-main-content");
+    if (cmsMain) {
+      if (!cmsHome) {
+        cmsHome = document.createComment("cms-main-content");
+        cmsMain.parentNode.insertBefore(cmsHome, cmsMain);
       }
-    });
+      var contactSlot = document.querySelector(".wa-contact-form-slot");
+      if (isContact && contactSlot) {
+        if (cmsMain.parentNode !== contactSlot) contactSlot.appendChild(cmsMain);
+        cmsMain.hidden = false;
+      } else {
+        if (cmsMain.previousSibling !== cmsHome) {
+          cmsHome.parentNode.insertBefore(cmsMain, cmsHome.nextSibling);
+        }
+        cmsMain.hidden = isHome || isWho || isWhat || isContact || !!activePractice || !!activeProfile;
+      }
+    }
 
     syncSectionMedia();
   }
