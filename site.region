@@ -62,7 +62,7 @@
         </div>
       </header>
 
-      <main id="main" class="content-container" role="main" data-content-field="main-content">
+      <main id="main" class="content-container" role="main">
         <section class="wa-hero" data-home-section>
           <div class="wa-container wa-hero__grid">
             <div>
@@ -210,9 +210,8 @@
               </section>
               <section class="wa-profile__section wa-contact-form">
                 <h2>Send us a message</h2>
-                <div class="wa-contact-form-slot" data-cms-content>
-                  {squarespace.main-content}
-                </div>
+                <!-- site.js moves .cms-main-content (the Form Block) in here on /contact -->
+                <div class="wa-contact-form-slot"></div>
               </section>
             </div>
           </div>
@@ -369,7 +368,8 @@
           </article>
         </section>
 
-        <div class="cms-main-content" data-cms-content hidden>
+        <!-- The only copy of the page's CMS content. Squarespace's editor needs exactly one. -->
+        <div class="cms-main-content" data-content-field="main-content" data-cms-content hidden>
           {squarespace.main-content}
         </div>
       </main>
