@@ -153,10 +153,10 @@
               </figure>
             </div>
             <ul class="wa-people-grid">
-              <li><a class="wa-person-card" href="/love"><img class="wa-person-card__img" data-src="assets/attorneys/thumbs/eric-love.jpg" alt="Eric V. Love" width="160" height="160" decoding="async"><span class="wa-person-card__name">Eric V. Love</span><span class="wa-person-card__role">Managing partner · Estate &amp; trust</span></a></li>
+              <li><a class="wa-person-card" href="/love"><img class="wa-person-card__img" data-src="assets/attorneys/thumbs/eric-love.jpg" alt="Eric V. Love" width="160" height="160" decoding="async"><span class="wa-person-card__name">Eric V. Love</span><span class="wa-person-card__role">Of counsel · Estate &amp; trust</span></a></li>
               <li><a class="wa-person-card" href="/lehman"><img class="wa-person-card__img" data-src="assets/attorneys/thumbs/jon_new.jpg" alt="Jonathan A. Lehmann" width="160" height="160" decoding="async"><span class="wa-person-card__name">Jonathan A. Lehmann</span><span class="wa-person-card__role">Partner · Estate &amp; tax planning</span></a></li>
               <li><a class="wa-person-card" href="/boyd"><img class="wa-person-card__img" data-src="assets/attorneys/thumbs/abby-boyd.jpg" alt="Abby C. Boyd" width="160" height="160" decoding="async"><span class="wa-person-card__name">Abby C. Boyd</span><span class="wa-person-card__role">Partner · Estate &amp; tax planning</span></a></li>
-              <li><a class="wa-person-card" href="/kingsber"><img class="wa-person-card__img" data-src="assets/attorneys/thumbs/walter-kingsbery.jpg" alt="Walter W. Kingsbery" width="160" height="160" decoding="async"><span class="wa-person-card__name">Walter W. Kingsbery</span><span class="wa-person-card__role">Of counsel</span></a></li>
+              <li><a class="wa-person-card" href="/kingsber"><img class="wa-person-card__img" data-src="assets/attorneys/thumbs/walter-kingsbery.jpg" alt="Walter W. Kingsbery" width="160" height="160" decoding="async"><span class="wa-person-card__name">Walter W. Kingsbery</span><span class="wa-person-card__role">Retired</span></a></li>
               <li><a class="wa-person-card" href="/labrie"><img class="wa-person-card__img" data-src="assets/attorneys/thumbs/maia-labrie.jpg" alt="Maia Labrie" width="160" height="160" decoding="async"><span class="wa-person-card__name">Maia Labrie</span><span class="wa-person-card__role">Attorney</span></a></li>
               <li><a class="wa-person-card" href="/wiggins"><img class="wa-person-card__img" data-src="assets/attorneys/thumbs/Rachael_head_shot.jpg" alt="Rachael Wiggins" width="160" height="160" decoding="async"><span class="wa-person-card__name">Rachael Wiggins</span><span class="wa-person-card__role">Attorney</span></a></li>
             </ul>
@@ -225,7 +225,7 @@
             <header class="wa-profile__hero">
               <img class="wa-profile__img" data-src="assets/attorneys/eric-love.jpg" alt="Eric V. Love" width="480" height="480" decoding="async">
               <div>
-                <p class="wa-profile__role">Managing partner · Estate &amp; trust</p>
+                <p class="wa-profile__role">Of counsel · Estate &amp; trust</p>
                 <h1 class="wa-page__title">Eric V. Love</h1>
               </div>
             </header>
@@ -278,13 +278,13 @@
             <header class="wa-profile__hero">
               <img class="wa-profile__img" data-src="assets/attorneys/walter-kingsbery.jpg" alt="Walter W. Kingsbery" width="480" height="480" decoding="async">
               <div>
-                <p class="wa-profile__role">Of counsel</p>
+                <p class="wa-profile__role">Retired</p>
                 <h1 class="wa-page__title">Walter W. Kingsbery</h1>
               </div>
             </header>
             <section class="wa-profile__section">
               <h2>Overview</h2>
-              <p>Walter W. Kingsbery is &ldquo;mostly&rdquo; retired, but remains of counsel to the firm. He received his undergraduate degree in accounting from Texas A&amp;M in 1975, and his law degree from Harvard University in 1979. His practice focuses on estate planning, estate and trust administration and tax-exempt organizations. Walter is currently on the board of directors of Live by Living Foundation, and has served on the boards of the International Mountain Explorers Connection, Imagine! and Global Response. He spends his free time on a wide spectrum of outdoor activities, reading, relaxing and socializing.</p>
+              <p>Walter W. Kingsbery is retired from the firm. He received his undergraduate degree in accounting from Texas A&amp;M in 1975, and his law degree from Harvard University in 1979. His practice focused on estate planning, estate and trust administration and tax-exempt organizations. Walter is currently on the board of directors of Live by Living Foundation, and has served on the boards of the International Mountain Explorers Connection, Imagine! and Global Response. He spends his free time on a wide spectrum of outdoor activities, reading, relaxing and socializing.</p>
             </section>
           </article>
         </section>
