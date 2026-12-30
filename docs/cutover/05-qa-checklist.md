@@ -55,7 +55,7 @@ From [url-map-and-redirects.md](url-map-and-redirects.md), after mappings are sa
 - [ ] Abby Boyd bio matches the latest copy (Baltimore, Bronfin clerkship, Lafayette).
 - [ ] Maia Labrie is present, including Form 706 work.
 - [ ] Rachael Wiggins is present, last name Wiggins, photo cropped the way the firm approved.
-- [ ] Eric Love bio includes Kansas, CPA / Deloitte, 1994, Erie.
+- [ ] Eric Love bio includes Kansas, Deloitte, 1994, Erie, and does not call him a CPA.
 - [ ] Tagline on the homepage is the one the firm approved.
 
 ## After the domain flip (starred smoke)
